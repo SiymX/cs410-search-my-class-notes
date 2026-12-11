@@ -17,15 +17,15 @@ Deadline shown by Coursera when checked: December 11, 2026, 12:59 AM EST (just a
 - [ ] Verify instructor approval for an individual project. The course overview says teams of one or two require approval; no approval is asserted here.
 - [x] Published to **https://github.com/SiymX/cs410-search-my-class-notes**. README checked; anonymous download verified all 24 files, all 12 tests, and reproducible evaluation results.
 - [x] Recorded tutorial: https://www.youtube.com/watch?v=vR_AzgNmZPg
-- [ ] Upload the tutorial to **Illinois Media Space** and verify access for graders.
-- [x] Added the YouTube tutorial link to the repository README. Illinois Media Space import is pending sign-in.
-- [ ] Edit the **existing** TextData project proposal: https://textdata.org/submissions/6acc28cca8567d79c2f7271b . Add the repository link, tutorial link, final summary, and `#report`. Keep the existing proposal/team information.
+- [x] Saved the tutorial on **Illinois Media Space** as unlisted (visible to anyone with the link): https://mediaspace.illinois.edu/media/t/1_t1drb9q9
+- [x] Added the YouTube tutorial link to the repository README. Media Space link is included too.
+- [x] Updated the existing TextData proposal with GitHub, both video links, progress details, results, and `#report`: https://textdata.org/submissions/6acc28cca8567d79c2f7271b
 - [ ] The progress-report course item displayed 0% when checked. Inspect the existing TextData progress section and any staff feedback; do not claim a score change unless verified.
-- [ ] After the links and materials are complete, submit the Coursera acknowledgment at https://www.coursera.org/learn/cs-410/assignment-submission/pHUCQ/project-code-documentation-and-presentation . Verify a submitted state.
+- [x] Coursera acknowledgment submitted December 10, 2026, at 11:22 PM EST. Page confirmed “Submitted — awaiting staff review.”
 
 ## TextData final-update draft
 
-Paste only after replacing the bracketed fields with actual public links and checking the content:
+The following links are now saved on the existing project proposal:
 
 > **Final report — Search My Class Notes**
 >
@@ -39,7 +39,7 @@ Paste only after replacing the bracketed fields with actual public links and che
 >
 > Software tutorial (YouTube): https://www.youtube.com/watch?v=vR_AzgNmZPg
 >
-> Illinois Media Space link: pending sign-in.
+> Illinois Media Space tutorial: https://mediaspace.illinois.edu/media/t/1_t1drb9q9
 >
 > #project #proposal #report
 
@@ -49,4 +49,4 @@ Paste only after replacing the bracketed fields with actual public links and che
 - Detailed overview: public code repository, documentation covering use and implementation, tutorial on Illinois Media Space linked from TextData, and `#report` when complete.
 - Overview: https://www.coursera.org/learn/cs-410/supplement/vtHNZ/course-project-overview
 
-No repository publication, video upload, TextData edit, instructor approval, or Coursera submission is implied by this local checklist.
+The publication and submission steps checked above were verified. Instructor approval for an individual project and the eventual grade are not asserted here.
