@@ -48,4 +48,4 @@ All 12 automated tests passed. They check the ranking formulas against hand calc
 
 The main limit is the small collection. There are no independent relevance judgments or user-study results, and this run doesn't show how well the app works on actual lecture notes. It also doesn't support PDF import, phrase queries, or semantic search. Those would need more work.
 
-The code, references, tests, and reports are included. The recorded tutorial still needs to be added.
+The code, references, tests, and reports are included. The recorded tutorial is available at https://www.youtube.com/watch?v=vR_AzgNmZPg.

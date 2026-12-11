@@ -16,9 +16,9 @@ Deadline shown by Coursera when checked: December 11, 2026, 12:59 AM EST (just a
 - [ ] Student review of the implementation, results, and course requirements.
 - [ ] Verify instructor approval for an individual project. The course overview says teams of one or two require approval; no approval is asserted here.
 - [x] Published to **https://github.com/SiymX/cs410-search-my-class-notes**. README checked; anonymous download verified all 24 files, all 12 tests, and reproducible evaluation results.
-- [ ] Record the actual software-usage tutorial. A script is not a recording.
+- [x] Recorded tutorial: https://www.youtube.com/watch?v=vR_AzgNmZPg
 - [ ] Upload the tutorial to **Illinois Media Space** and verify access for graders.
-- [ ] Add the real presentation link to the repository README.
+- [x] Added the YouTube tutorial link to the repository README. Illinois Media Space import is pending sign-in.
 - [ ] Edit the **existing** TextData project proposal: https://textdata.org/submissions/6acc28cca8567d79c2f7271b . Add the repository link, tutorial link, final summary, and `#report`. Keep the existing proposal/team information.
 - [ ] The progress-report course item displayed 0% when checked. Inspect the existing TextData progress section and any staff feedback; do not claim a score change unless verified.
 - [ ] After the links and materials are complete, submit the Coursera acknowledgment at https://www.coursera.org/learn/cs-410/assignment-submission/pHUCQ/project-code-documentation-and-presentation . Verify a submitted state.
@@ -37,7 +37,9 @@ Paste only after replacing the bracketed fields with actual public links and che
 >
 > Code and documentation: https://github.com/SiymX/cs410-search-my-class-notes
 >
-> Software tutorial: [REAL ILLINOIS MEDIA SPACE URL]
+> Software tutorial (YouTube): https://www.youtube.com/watch?v=vR_AzgNmZPg
+>
+> Illinois Media Space link: pending sign-in.
 >
 > #project #proposal #report
 
