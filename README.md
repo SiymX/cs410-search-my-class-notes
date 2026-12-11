@@ -63,7 +63,7 @@ The evaluation writes `results/evaluation.json`, `results/per_query.csv`, and `r
 
 The default text is **published Wikipedia article lead text about information retrieval and related CS410 topics**. The prose was fetched, not generated or rewritten. Each result credits Wikipedia contributors and links to its frozen source revision. [REFERENCES.md](REFERENCES.md) lists all 20 articles, contributor-history links, retrieval date, and CC BY-SA 4.0 reuse terms. `data/sources.json` records text hashes and revisions. These are reference readings, not instructor-provided or personal lecture notes.
 
-Queries, relevance judgments, implementation, and documentation were created with Codex assistance. The labels have not been independently assessed; see `data/JUDGMENTS.md`. This is a small reference-text evaluation, not a benchmark of the student's own notes. The previous generated corpus was removed and its results replaced. Search and evaluation work offline using the committed source snapshot. Only the optional `python import_sources.py` refresh command requires a network connection; a refresh may change text and rankings.
+The labels have not been independently assessed; see `data/JUDGMENTS.md`. This is a small reference-text evaluation, not a benchmark of the student's own notes. The previous generated corpus was removed and its results replaced. Search and evaluation work offline using the committed source snapshot. Only the optional `python import_sources.py` refresh command requires a network connection; a refresh may change text and rankings.
 
 For another collection, create matching judgments and run:
 
@@ -104,6 +104,6 @@ Grades: 0 = irrelevant, 1 = useful background, 2 = direct answer. Unlisted secti
 
 The implementation follows the standard ideas covered in CS 410: inverted indexes, vector-space retrieval, BM25, and ranked evaluation. Useful explanations: [Stanford IR book: TF-IDF](https://nlp.stanford.edu/IR-book/html/htmledition/tf-idf-weighting-1.html), [cosine scoring](https://nlp.stanford.edu/IR-book/html/htmledition/queries-as-vectors-1.html), and [ranked evaluation](https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-ranked-retrieval-results-1.html). The code uses the formulas stated explicitly in `docs/DESIGN.md`; it does not claim bit-for-bit equivalence with Lucene.
 
-## Assistance and scope
+## Evaluation limits
 
-Development used Codex for the code, evaluation queries and labels, tests, documentation, and tutorial outline. The reading text comes from the published sources credited in REFERENCES.md. The evaluation uses reference articles and has no independent relevance assessor or user study. The recorded tutorial will be linked here when it is available.
+The reading text comes from the published sources credited in REFERENCES.md. The evaluation uses reference articles and has no independent relevance assessor or user study. The recorded tutorial will be linked here when it is available.

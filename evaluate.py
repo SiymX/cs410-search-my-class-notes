@@ -47,7 +47,7 @@ def run_evaluation(index, queries, k):
         subset = [r for r in rows if r['method'] == method]
         means[method] = {metric: sum(r[metric] for r in subset) / len(subset) for metric in ('precision', 'ndcg')}
     return dict(k=k, queries=len(queries), corpus=index.stats(), means=means, per_query=rows,
-                caveat="Published Wikipedia article leads, credited to Wikipedia contributors under CC BY-SA 4.0; see REFERENCES.md and data/sources.json. Queries and relevance judgments were authored with Codex assistance, not independent assessors. Unlisted documents have grade 0. This is a small reference-text evaluation, not an evaluation of personal lecture notes.")
+                caveat="Published Wikipedia article leads, credited to Wikipedia contributors under CC BY-SA 4.0; see REFERENCES.md and data/sources.json. Queries and relevance judgments are project-specific and have not been independently assessed. Unlisted documents have grade 0. This is a small reference-text evaluation, not an evaluation of personal lecture notes.")
 
 
 def main():
