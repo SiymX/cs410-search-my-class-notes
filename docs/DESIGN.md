@@ -4,13 +4,13 @@
 
 `JSON or text/Markdown folder → sections → shared tokenizer → inverted index → BM25 / TF-IDF → ranked results → snippets → browser`
 
-The index is built in memory once on startup. There is no database or network dependency. Keeping this small makes it easier for a grader to run the code and inspect the formulas. Restarting rebuilds the index after notes change.
+The app builds its index in memory when it starts. No database is needed. If the notes change, restart the app to pick them up.
 
-## Preprocessing and index
+## Preparing the text
 
-A section's searchable text is its title, a space, and its body. The title is included once; there is no separate title boost. The bundled input is a frozen collection of 20 Wikipedia leads with per-document credits and CC BY-SA 4.0 licensing. `import_sources.py` retrieves published text through MediaWiki TextExtracts; it does not generate replacements. `REFERENCES.md` and `data/sources.json` record provenance. Unicode case folding normalizes capitalization. Maximal runs of Unicode letters or numbers form tokens; underscores and hyphens split tokens. No stemming, stop-word removal, phrase matching, or synonym expansion is applied. Both rankers use exactly the same tokens.
+Each section is searched as title plus body. The title is included once and gets no extra weight. The included collection has the opening text from 20 Wikipedia articles, with credits and CC BY-SA 4.0 licensing. `import_sources.py` retrieves published text through MediaWiki TextExtracts; it does not generate replacements. `REFERENCES.md` and `data/sources.json` show where each text came from. Unicode case folding handles capitalization. Letters and numbers are kept as tokens. Underscores and hyphens split words. No stemming, stop-word removal, phrase matching, or synonym expansion is applied. Both rankers use exactly the same tokens.
 
-For each document the index stores term counts and length. For each term a postings dictionary maps document ID to frequency. Document frequency is the size of that dictionary. Query scoring only visits postings for query terms. The index also precomputes document vector lengths for TF-IDF. Memory use grows with the total number of distinct document-term pairs. Building the index is linear in token count, followed by vector-norm computation. Search traverses query postings and sorts matching documents in O(M log M) for M candidates. This is suitable for a small notes collection; it is not optimized for millions of sections.
+For each document, the index keeps its length and word counts. A postings dictionary records which documents contain each word and how often. Document frequency is the number of documents in that list. Search only scores documents with a matching query word. The index also precomputes document vector lengths for TF-IDF. Memory use grows with the total number of distinct document-term pairs. Building the index is linear in token count, followed by vector-norm computation. Search traverses query postings and sorts matching documents in O(M log M) for M candidates. This is enough for a small notes collection. It has not been tested on millions of sections.
 
 ## BM25
 
@@ -23,7 +23,7 @@ contribution(t,d) = idf(t) * tf(t,d) * (k1 + 1)
 score(q,d) = sum of contributions for distinct matching query terms
 ```
 
-Defaults: k1 = 1.2 and b = 0.75. Repeated query words contribute only once to BM25. Repeated document terms saturate. Setting b to zero removes the length penalty. The positive IDF variant keeps contributions positive even for common words. There is no claim that BM25 always wins: scoring choices should be checked with relevance judgments.
+Defaults: k1 = 1.2 and b = 0.75. Repeated query words contribute only once to BM25. Repeating a word in a document adds less and less to the score. Setting b to zero removes the length penalty. This version uses positive IDF values. BM25 is still something to compare against labels, not an automatic winner.
 
 ## Cosine TF-IDF
 
@@ -35,7 +35,7 @@ score(q,d) = dot(query_vector, document_vector)
              / (query_norm * document_norm)
 ```
 
-Only terms in the collection vocabulary enter the query vector. This choice means an unknown query term does not rescale all known-term matches. Repeating query terms affects the TF-IDF query direction. Empty and entirely unknown queries return no results. Documents with no matching terms are not returned. Ties are resolved by ascending document ID, making evaluation reproducible.
+Only terms in the collection vocabulary enter the query vector. This choice means an unknown query term does not rescale all known-term matches. Repeating query terms affects the TF-IDF query direction. Empty and entirely unknown queries return no results. Documents with no matching terms are not returned. If two scores tie, document ID decides the order. That keeps repeated runs consistent.
 
 ## Interface and HTTP API
 
@@ -45,8 +45,8 @@ The browser highlights matching words, lets the user expand sections, offers exa
 
 ## Evaluation and checks
 
-`evaluate.py` evaluates both rankers on the same corpus and labels. Query-level results remain visible in CSV and JSON so failures are not hidden by a mean. `tests/test_search.py` checks BM25 and TF-IDF against independent hand calculations, verifies graded nDCG, deterministic ties, out-of-vocabulary behavior, b=0, invalid inputs, Markdown imports, and HTTP input handling. A provenance check verifies all source hashes, revision URLs, and licenses. Each browser result links to its source revision, and `/references` exposes the complete source list. It also validates every included query against the corpus.
+`evaluate.py` evaluates both rankers on the same corpus and labels. The CSV and JSON keep the results for each query, so it is possible to see the mistakes behind the average. `tests/test_search.py` checks BM25 and TF-IDF against independent hand calculations, verifies graded nDCG, deterministic ties, out-of-vocabulary behavior, b=0, invalid inputs, Markdown imports, and HTTP input handling. A source check verifies the text hashes, article versions, and licenses. Each browser result links to its source revision, and `/references` exposes the complete source list. It also validates every included query against the corpus.
 
 ## Limits and possible next steps
 
-Lexical search needs shared vocabulary. `automobile` will not retrieve a section that only says `car`. Common query words can introduce noisy results because no stop-word list is used. a broad query containing `model` can match several unrelated models. There is no exact-phrase or Boolean-query syntax. Large unstructured text files should be split into smaller sections before loading; Markdown headings make that easier. No OCR, PDF parsing, authentication, persistent index, semantic model, relevance-feedback loop, or user study is included. Those would be later work, not delivered features.
+The query and text need to share words. `automobile` will not retrieve a section that only says `car`. Common words can bring in weak results because there is no stop-word list. For example, `model` can match several unrelated topics. There is no exact-phrase or Boolean-query syntax. Large unstructured text files should be split into smaller sections before loading; Markdown headings make that easier. No OCR, PDF parsing, authentication, persistent index, semantic model, relevance-feedback loop, or user study is included. These are possible next steps.

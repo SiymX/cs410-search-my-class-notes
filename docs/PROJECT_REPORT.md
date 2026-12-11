@@ -1,52 +1,51 @@
-# Project report: Search My Class Notes
+# Search My Class Notes — project report
 
 Khandakar Sayeem · ksayeem2 · CS 410 · December 10, 2026
 
-## What the tool does
+## The idea
 
-Remembering a topic is easier than remembering which file contains it. This project searches note-sized texts with BM25 and cosine TF-IDF. The two result columns let a user compare rankings, open the full text, inspect matched terms, and see how each score was built. It supports a folder of personal text/Markdown notes, but the bundled evaluation uses published reference readings about information retrieval and related course topics.
+Sometimes you remember a topic but can't remember which file it was in. This app helps with that. Type a few words and it shows matching sections, with BM25 on one side and TF-IDF on the other. You can open a result, read the whole section, and check why it got that score.
 
-The implementation includes a text/Markdown folder loader, JSON loader, inverted index, both rankers, browser interface, terminal search, evaluation exports, and automated tests. It uses Python's standard library and plain browser JavaScript. Search does not require an API key or an external service.
+The app can load text and Markdown notes from a folder, or read a JSON file. It runs locally with Python and doesn't need extra packages. There's also a terminal search option.
 
-## Source collection and credit
+## Where the text comes from
 
-The corpus has 20 published English Wikipedia article leads, totaling 3,249 words. Topics include BM25, TF-IDF, cosine similarity, inverted indexes, tokenization, stemming, query expansion, evaluation, PageRank, language models, classification, clustering, and recommendations. The lead text was fetched through MediaWiki TextExtracts and was not replaced with generated prose. Plain-text extraction removes formatting and can flatten equations; users can follow each result's original-source link for the formatted version.
+The included collection has the opening text from 20 Wikipedia articles, about 3,249 words altogether. The topics are related to CS410: BM25, TF-IDF, indexing, query expansion, PageRank, evaluation, and a few others. These are reference readings. They aren't personal notes or notes posted by the instructor.
 
-Text is credited to **Wikipedia contributors** under **CC BY-SA 4.0**. [REFERENCES.md](../REFERENCES.md) lists every article, its frozen revision, contributor history, and license. `data/sources.json` records retrieval details and SHA-256 hashes. These are reference readings, not instructor-provided or personal lecture notes. Wikipedia is collaboratively edited; this project does not make claims about every contributor's writing process or imply endorsement by the source authors.
+Every result credits Wikipedia contributors and links to the saved article revision. The text is used under CC BY-SA 4.0. The full credits are in [REFERENCES.md](../REFERENCES.md), and `data/sources.json` records the versions and text hashes. The wording comes from those sources. Plain-text extraction can make equations look messy, so the original page is linked too.
 
-## Evaluation setup
+## How it was checked
 
-There are 18 fixed queries with relevance grades 0, 1, and 2. Grade 2 means a direct answer; grade 1 means useful background. Unlisted documents have grade 0. The queries and labels were prepared after inspecting the source text and before scoring the replacement collection. No independent assessor has checked the labels. Many queries contain article-title terms, so the test favors lexical matching and should not be treated as a general benchmark. `data/JUDGMENTS.md` explains the judgment process.
+The comparison uses 18 queries. Each article gets a relevance grade: 2 for a direct answer, 1 for useful background, and 0 for irrelevant. Articles not listed for a query count as 0. The labels were made after reading the text and before running the comparison. Nobody else has checked those labels, so there is some judgment involved.
 
-Both rankers use title plus body with the same case-folded tokenizer. BM25 uses k1=1.2 and b=0.75. Evaluation uses k=3. No parameters were tuned against these results.
+Both methods search the title and body using the same tokens. BM25 uses k1=1.2 and b=0.75. The test looks at the first three results. The settings weren't adjusted to chase a better score.
 
-## Measured results
+## Results
 
-| Method | Mean Precision@3 | Mean nDCG@3 |
+| Method | Precision@3 | nDCG@3 |
 |---|---:|---:|
 | BM25 | 0.4444 | 0.9594 |
 | Cosine TF-IDF | 0.4444 | 0.9574 |
 
-These values come from `python evaluate.py` on the published-source snapshot. The earlier generated collection and its results were removed. Full query-level data is in `results/`. BM25's nDCG is about 0.002 higher here. The small difference and subjective labels do not justify a claim that BM25 is generally better.
+These numbers come from `python evaluate.py`. The full results for every query are in `results/`.
 
-Precision@3 always divides by three, even when only one relevant article exists or fewer than three articles match. That is why a query can have perfect nDCG while Precision@3 is only one third. nDCG measures the ordering of the available relevance grades; it does not prove all returned documents are useful.
+BM25 is a little ahead on nDCG, about 0.002. Still a small test though. That difference isn't enough to say it will work better on everyone's notes. Several queries also use words from the article titles, which makes them easier to match.
 
-## Examples and failures
+Precision@3 divides by three even if there is only one relevant article. So a search can put the right article first, get perfect nDCG, and still have Precision@3 of one third. The two numbers answer different questions.
 
-- `PageRank link importance`: both methods put the PageRank article first. Only two documents match; the TF-IDF article is an irrelevant second hit under the supplied labels. nDCG is 1.0 because the only labeled relevant article is first.
-- `query expansion synonyms spelling`: BM25 ranks query expansion first and stemming second. TF-IDF puts the query-likelihood article second and stemming third. BM25's nDCG is 1.0 and TF-IDF's is 0.9639 under these judgments.
-- `inverse document frequency word importance`: both rank TF-IDF first but miss the BM25 background article in the top three. Both have nDCG 0.8262. A direct answer at the top does not imply all useful background was found.
-- `precision recall relevant retrieved`: both rank precision and recall first, but the background DCG article is outside the top three. Both get nDCG 0.8262.
-- `photosynthesis`: no matching term exists in the source collection, so both return an explicit no-match message. The system does not expand synonyms or provide semantic retrieval.
+## What worked, and what didn't
 
-These examples also expose the limits of the labels. Calling an article useful background is subjective. The repository keeps both the labels and actual rankings so a reviewer can examine that judgment.
+- For `PageRank link importance`, both methods put PageRank first. The second hit is the TF-IDF article because it also contains “importance.” That second hit isn't useful for this query under the labels.
+- For `query expansion synonyms spelling`, BM25 puts stemming second. TF-IDF puts query likelihood second and stemming third. Stemming is labeled useful background, so BM25 does a bit better here: 1.0 nDCG against 0.9639.
+- For `inverse document frequency word importance`, both find TF-IDF first but miss the BM25 background article in the top three. Both get 0.8262 nDCG. Finding the main answer doesn't mean all useful results were found.
+- For `photosynthesis`, there are no matching words, so the app shows no results. It doesn't understand synonyms or guess what a query means.
 
-## Validation and limits
+The labels aren't a perfect answer key. Another reader might judge the background articles differently. Keeping the labels and rankings in the project makes that easier to check.
 
-The suite has 12 tests covering hand-calculated scores and metrics, edge cases, parameter validation, file loading, HTTP input handling, query consistency, and provenance hashes for every source document. Chrome was used to inspect the search UI and result details. The exact check record is in `docs/VALIDATION.md`.
+## Testing and limits
 
-The corpus is small and its article introductions often contain their topic names. The evaluation has no independent judgments or user study and does not measure performance on actual class notes. Text extraction can flatten mathematical notation; the original-source links remain available. Phrase matching, semantic retrieval, PDF import, and persistent indexing are not implemented.
+All 12 automated tests passed. They check the ranking formulas against hand calculations, evaluation scores, file loading, invalid inputs, empty searches, and source hashes. The interface was also checked in Chrome. Details are in `docs/VALIDATION.md`.
 
-## Project scope
+The main limit is the small collection. There are no independent relevance judgments or user-study results, and this run doesn't show how well the app works on actual lecture notes. It also doesn't support PDF import, phrase queries, or semantic search. Those would need more work.
 
-This individual project includes the implementation, source collection, evaluation, tests, and documentation. The corpus prose belongs to the credited published sources. A recorded tutorial is still to be added.
+The code, references, tests, and reports are included. The recorded tutorial still needs to be added.
