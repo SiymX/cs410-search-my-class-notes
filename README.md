@@ -4,6 +4,10 @@ A small local search tool for lecture notes. Type a query and see BM25 and cosin
 
 CS 410 final project · Khandakar Sayeem (`ksayeem2`) · Individual project
 
+## Tutorial video
+
+[Watch the project walkthrough](https://www.youtube.com/watch?v=vR_AzgNmZPg).
+
 ## Run it
 
 Requires **Python 3.10 or later**. No extra packages.
@@ -106,4 +110,4 @@ The implementation follows the standard ideas covered in CS 410: inverted indexe
 
 ## Evaluation limits
 
-The reading text comes from the published sources credited in REFERENCES.md. The evaluation uses reference articles and has no independent relevance assessor or user study. The recorded tutorial will be linked here when it is available.
+The reading text comes from the published sources credited in REFERENCES.md. The evaluation uses reference articles and has no independent relevance assessor or user study. The recorded tutorial is linked above.
