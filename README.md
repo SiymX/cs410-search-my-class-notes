@@ -6,7 +6,7 @@ CS 410 final project · Khandakar Sayeem (`ksayeem2`) · Individual project
 
 ## Run it
 
-Requires **Python 3.10 or later**. No packages, API keys, accounts, Java, or model downloads are needed. Windows, macOS, and Linux are supported by the Python standard library; this copy was tested on Windows.
+Requires **Python 3.10 or later**. No extra packages.
 
 From the project folder:
 
@@ -14,9 +14,9 @@ From the project folder:
 python app.py
 ```
 
-Open **http://127.0.0.1:8765** in your browser. On Windows, `py app.py` also works when the Python launcher is installed. Stop the server with Ctrl+C in the terminal. If the port is busy, run `python app.py --port 8766` and open that port instead. The server listens only on your own computer.
+Go to **http://127.0.0.1:8765**, enter a query, and compare the results. Expand a result to read the full text. Ctrl+C stops the app.
 
-Try `PageRank link importance`, `query document vectors`, and `Laplace smoothing zero counts`. Expand a result to read the full section and the score contributed by each query term. The numbers from BM25 and TF-IDF use different scales: compare order, not raw scores between columns.
+Example: `PageRank link importance`. Compare the order of results; BM25 and TF-IDF scores use different scales.
 
 ## Search your own notes
 
@@ -36,7 +36,7 @@ You can also supply a JSON array:
 ]
 ```
 
-IDs must be unique, and `id`, `title`, and `text` must be nonempty strings. The `source` field is optional. Use `python app.py --corpus notes.json` to load the file. No notes are sent to an external API. Anyone who can use your computer can see the local page, so stop the server when finished.
+IDs must be unique. `id`, `title`, and `text` are required; `source` is optional. Load a JSON collection with `python app.py --corpus notes.json`.
 
 ## Terminal search
 
