@@ -1,0 +1,37 @@
+query_id,query,method,precision,ndcg,ranked_ids
+q01,finding resources for an information need,bm25,0.3333333333333333,1.0,ir-overview | ir-expansion | ir-cosine
+q01,finding resources for an information need,tfidf,0.3333333333333333,1.0,ir-overview | ir-expansion | ir-vector
+q02,probabilistic BM25 ranking,bm25,0.6666666666666666,1.0,ir-bm25 | ir-tfidf | eval-ndcg
+q02,probabilistic BM25 ranking,tfidf,0.6666666666666666,1.0,ir-bm25 | ir-tfidf | eval-ndcg
+q03,inverse document frequency word importance,bm25,0.3333333333333333,0.8262346571285599,ir-tfidf | index-inverted | ir-cosine
+q03,inverse document frequency word importance,tfidf,0.3333333333333333,0.8262346571285599,ir-tfidf | lm-query | index-stem
+q04,angle between vectors cosine similarity,bm25,0.6666666666666666,1.0,ir-cosine | ir-vector | ir-feedback
+q04,angle between vectors cosine similarity,tfidf,0.6666666666666666,1.0,ir-cosine | ir-vector | ir-feedback
+q05,inverted index word locations,bm25,0.3333333333333333,0.8262346571285599,index-inverted | index-stem | ir-tfidf
+q05,inverted index word locations,tfidf,0.3333333333333333,0.8262346571285599,index-inverted | index-stem | ir-tfidf
+q06,lexical tokenization meaningful tokens,bm25,0.3333333333333333,1.0,index-token
+q06,lexical tokenization meaningful tokens,tfidf,0.3333333333333333,1.0,index-token
+q07,stemming inflected words root,bm25,0.6666666666666666,1.0,index-stem | ir-expansion | index-stop
+q07,stemming inflected words root,tfidf,0.6666666666666666,1.0,index-stem | ir-expansion | index-stop
+q08,stop words filtered natural language,bm25,0.3333333333333333,1.0,index-stop | ir-expansion | index-token
+q08,stop words filtered natural language,tfidf,0.3333333333333333,1.0,index-stop | index-token | ir-expansion
+q09,query expansion synonyms spelling,bm25,0.6666666666666666,1.0,ir-expansion | index-stem | lm-query
+q09,query expansion synonyms spelling,tfidf,0.6666666666666666,0.9639404333166532,ir-expansion | lm-query | index-stem
+q10,relevance feedback explicit implicit,bm25,0.3333333333333333,1.0,ir-feedback | ir-vector | eval-ndcg
+q10,relevance feedback explicit implicit,tfidf,0.3333333333333333,1.0,ir-feedback | ir-vector | ir-bm25
+q11,precision recall relevant retrieved,bm25,0.3333333333333333,0.8262346571285599,eval-precision | lm-query | ir-feedback
+q11,precision recall relevant retrieved,tfidf,0.3333333333333333,0.8262346571285599,eval-precision | lm-query | ir-feedback
+q12,graded relevance discounted position ranking,bm25,0.3333333333333333,0.8262346571285599,eval-ndcg | ir-bm25 | ir-tfidf
+q12,graded relevance discounted position ranking,tfidf,0.3333333333333333,0.8262346571285599,eval-ndcg | ir-tfidf | ir-bm25
+q13,PageRank link importance,bm25,0.3333333333333333,1.0,web-pagerank | ir-tfidf
+q13,PageRank link importance,tfidf,0.3333333333333333,1.0,web-pagerank | ir-tfidf
+q14,query likelihood language model,bm25,0.3333333333333333,1.0,lm-query | ir-expansion | ir-tfidf
+q14,query likelihood language model,tfidf,0.3333333333333333,1.0,lm-query | ir-expansion | ir-vector
+q15,Laplace smoothing zero counts,bm25,0.3333333333333333,1.0,lm-smoothing | ir-cosine
+q15,Laplace smoothing zero counts,tfidf,0.3333333333333333,1.0,lm-smoothing | ir-cosine
+q16,Naive Bayes conditional independence classifier,bm25,0.3333333333333333,1.0,text-classify | text-cluster
+q16,Naive Bayes conditional independence classifier,tfidf,0.3333333333333333,1.0,text-classify | text-cluster
+q17,k-means nearest centroid clusters,bm25,0.6666666666666666,0.9639404333166532,text-cluster | eval-precision | ir-cosine
+q17,k-means nearest centroid clusters,tfidf,0.6666666666666666,0.9639404333166532,text-cluster | eval-precision | ir-cosine
+q18,collaborative filtering user preferences predictions,bm25,0.6666666666666666,1.0,rec-collab | rec-content | ir-vector
+q18,collaborative filtering user preferences predictions,tfidf,0.6666666666666666,1.0,rec-collab | rec-content | ir-vector

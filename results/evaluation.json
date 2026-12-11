@@ -1,0 +1,447 @@
+{
+  "k": 3,
+  "queries": 18,
+  "corpus": {
+    "documents": 20,
+    "vocabulary": 984,
+    "average_length": 168.95,
+    "k1": 1.2,
+    "b": 0.75,
+    "sourced_collection": true
+  },
+  "means": {
+    "bm25": {
+      "precision": 0.4444444444444444,
+      "ndcg": 0.9593821701017163
+    },
+    "tfidf": {
+      "precision": 0.4444444444444444,
+      "ndcg": 0.9573788608415303
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "q01",
+      "query": "finding resources for an information need",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-overview",
+        "ir-expansion",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q01",
+      "query": "finding resources for an information need",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-overview",
+        "ir-expansion",
+        "ir-vector"
+      ]
+    },
+    {
+      "query_id": "q02",
+      "query": "probabilistic BM25 ranking",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-bm25",
+        "ir-tfidf",
+        "eval-ndcg"
+      ]
+    },
+    {
+      "query_id": "q02",
+      "query": "probabilistic BM25 ranking",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-bm25",
+        "ir-tfidf",
+        "eval-ndcg"
+      ]
+    },
+    {
+      "query_id": "q03",
+      "query": "inverse document frequency word importance",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "ir-tfidf",
+        "index-inverted",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q03",
+      "query": "inverse document frequency word importance",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "ir-tfidf",
+        "lm-query",
+        "index-stem"
+      ]
+    },
+    {
+      "query_id": "q04",
+      "query": "angle between vectors cosine similarity",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-cosine",
+        "ir-vector",
+        "ir-feedback"
+      ]
+    },
+    {
+      "query_id": "q04",
+      "query": "angle between vectors cosine similarity",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-cosine",
+        "ir-vector",
+        "ir-feedback"
+      ]
+    },
+    {
+      "query_id": "q05",
+      "query": "inverted index word locations",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "index-inverted",
+        "index-stem",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q05",
+      "query": "inverted index word locations",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "index-inverted",
+        "index-stem",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q06",
+      "query": "lexical tokenization meaningful tokens",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-token"
+      ]
+    },
+    {
+      "query_id": "q06",
+      "query": "lexical tokenization meaningful tokens",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-token"
+      ]
+    },
+    {
+      "query_id": "q07",
+      "query": "stemming inflected words root",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-stem",
+        "ir-expansion",
+        "index-stop"
+      ]
+    },
+    {
+      "query_id": "q07",
+      "query": "stemming inflected words root",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-stem",
+        "ir-expansion",
+        "index-stop"
+      ]
+    },
+    {
+      "query_id": "q08",
+      "query": "stop words filtered natural language",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-stop",
+        "ir-expansion",
+        "index-token"
+      ]
+    },
+    {
+      "query_id": "q08",
+      "query": "stop words filtered natural language",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "index-stop",
+        "index-token",
+        "ir-expansion"
+      ]
+    },
+    {
+      "query_id": "q09",
+      "query": "query expansion synonyms spelling",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-expansion",
+        "index-stem",
+        "lm-query"
+      ]
+    },
+    {
+      "query_id": "q09",
+      "query": "query expansion synonyms spelling",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 0.9639404333166532,
+      "ranked_ids": [
+        "ir-expansion",
+        "lm-query",
+        "index-stem"
+      ]
+    },
+    {
+      "query_id": "q10",
+      "query": "relevance feedback explicit implicit",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-feedback",
+        "ir-vector",
+        "eval-ndcg"
+      ]
+    },
+    {
+      "query_id": "q10",
+      "query": "relevance feedback explicit implicit",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "ir-feedback",
+        "ir-vector",
+        "ir-bm25"
+      ]
+    },
+    {
+      "query_id": "q11",
+      "query": "precision recall relevant retrieved",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "eval-precision",
+        "lm-query",
+        "ir-feedback"
+      ]
+    },
+    {
+      "query_id": "q11",
+      "query": "precision recall relevant retrieved",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "eval-precision",
+        "lm-query",
+        "ir-feedback"
+      ]
+    },
+    {
+      "query_id": "q12",
+      "query": "graded relevance discounted position ranking",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "eval-ndcg",
+        "ir-bm25",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q12",
+      "query": "graded relevance discounted position ranking",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 0.8262346571285599,
+      "ranked_ids": [
+        "eval-ndcg",
+        "ir-tfidf",
+        "ir-bm25"
+      ]
+    },
+    {
+      "query_id": "q13",
+      "query": "PageRank link importance",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "web-pagerank",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q13",
+      "query": "PageRank link importance",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "web-pagerank",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q14",
+      "query": "query likelihood language model",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "lm-query",
+        "ir-expansion",
+        "ir-tfidf"
+      ]
+    },
+    {
+      "query_id": "q14",
+      "query": "query likelihood language model",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "lm-query",
+        "ir-expansion",
+        "ir-vector"
+      ]
+    },
+    {
+      "query_id": "q15",
+      "query": "Laplace smoothing zero counts",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "lm-smoothing",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q15",
+      "query": "Laplace smoothing zero counts",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "lm-smoothing",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q16",
+      "query": "Naive Bayes conditional independence classifier",
+      "method": "bm25",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "text-classify",
+        "text-cluster"
+      ]
+    },
+    {
+      "query_id": "q16",
+      "query": "Naive Bayes conditional independence classifier",
+      "method": "tfidf",
+      "precision": 0.3333333333333333,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "text-classify",
+        "text-cluster"
+      ]
+    },
+    {
+      "query_id": "q17",
+      "query": "k-means nearest centroid clusters",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 0.9639404333166532,
+      "ranked_ids": [
+        "text-cluster",
+        "eval-precision",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q17",
+      "query": "k-means nearest centroid clusters",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 0.9639404333166532,
+      "ranked_ids": [
+        "text-cluster",
+        "eval-precision",
+        "ir-cosine"
+      ]
+    },
+    {
+      "query_id": "q18",
+      "query": "collaborative filtering user preferences predictions",
+      "method": "bm25",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "rec-collab",
+        "rec-content",
+        "ir-vector"
+      ]
+    },
+    {
+      "query_id": "q18",
+      "query": "collaborative filtering user preferences predictions",
+      "method": "tfidf",
+      "precision": 0.6666666666666666,
+      "ndcg": 1.0,
+      "ranked_ids": [
+        "rec-collab",
+        "rec-content",
+        "ir-vector"
+      ]
+    }
+  ],
+  "caveat": "Published Wikipedia article leads, credited to Wikipedia contributors under CC BY-SA 4.0; see REFERENCES.md and data/sources.json. Queries and relevance judgments were authored with Codex assistance, not independent assessors. Unlisted documents have grade 0. This is a small reference-text evaluation, not an evaluation of personal lecture notes."
+}
