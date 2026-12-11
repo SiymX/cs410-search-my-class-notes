@@ -1,0 +1,138 @@
+[
+  {
+    "id": "q01",
+    "query": "finding resources for an information need",
+    "relevance": {
+      "ir-overview": 2
+    }
+  },
+  {
+    "id": "q02",
+    "query": "probabilistic BM25 ranking",
+    "relevance": {
+      "ir-bm25": 2,
+      "ir-tfidf": 1
+    }
+  },
+  {
+    "id": "q03",
+    "query": "inverse document frequency word importance",
+    "relevance": {
+      "ir-tfidf": 2,
+      "ir-bm25": 1
+    }
+  },
+  {
+    "id": "q04",
+    "query": "angle between vectors cosine similarity",
+    "relevance": {
+      "ir-cosine": 2,
+      "ir-vector": 1
+    }
+  },
+  {
+    "id": "q05",
+    "query": "inverted index word locations",
+    "relevance": {
+      "index-inverted": 2,
+      "ir-overview": 1
+    }
+  },
+  {
+    "id": "q06",
+    "query": "lexical tokenization meaningful tokens",
+    "relevance": {
+      "index-token": 2
+    }
+  },
+  {
+    "id": "q07",
+    "query": "stemming inflected words root",
+    "relevance": {
+      "index-stem": 2,
+      "ir-expansion": 1
+    }
+  },
+  {
+    "id": "q08",
+    "query": "stop words filtered natural language",
+    "relevance": {
+      "index-stop": 2
+    }
+  },
+  {
+    "id": "q09",
+    "query": "query expansion synonyms spelling",
+    "relevance": {
+      "ir-expansion": 2,
+      "index-stem": 1
+    }
+  },
+  {
+    "id": "q10",
+    "query": "relevance feedback explicit implicit",
+    "relevance": {
+      "ir-feedback": 2
+    }
+  },
+  {
+    "id": "q11",
+    "query": "precision recall relevant retrieved",
+    "relevance": {
+      "eval-precision": 2,
+      "eval-ndcg": 1
+    }
+  },
+  {
+    "id": "q12",
+    "query": "graded relevance discounted position ranking",
+    "relevance": {
+      "eval-ndcg": 2,
+      "eval-precision": 1
+    }
+  },
+  {
+    "id": "q13",
+    "query": "PageRank link importance",
+    "relevance": {
+      "web-pagerank": 2
+    }
+  },
+  {
+    "id": "q14",
+    "query": "query likelihood language model",
+    "relevance": {
+      "lm-query": 2
+    }
+  },
+  {
+    "id": "q15",
+    "query": "Laplace smoothing zero counts",
+    "relevance": {
+      "lm-smoothing": 2
+    }
+  },
+  {
+    "id": "q16",
+    "query": "Naive Bayes conditional independence classifier",
+    "relevance": {
+      "text-classify": 2
+    }
+  },
+  {
+    "id": "q17",
+    "query": "k-means nearest centroid clusters",
+    "relevance": {
+      "text-cluster": 2,
+      "ir-cosine": 1
+    }
+  },
+  {
+    "id": "q18",
+    "query": "collaborative filtering user preferences predictions",
+    "relevance": {
+      "rec-collab": 2,
+      "rec-content": 1
+    }
+  }
+]

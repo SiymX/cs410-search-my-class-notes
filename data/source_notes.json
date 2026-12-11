@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ir-overview",
+    "title": "Information retrieval",
+    "text": "In computing and information science, information retrieval (IR) is the task of identifying and retrieving information system resources that are relevant to an information need. The information need can be specified in the form of a search query. In the case of document retrieval, queries can be based on full-text or other content-based indexing. Information retrieval is the science of searching for information in a document, searching for documents themselves, and also searching for the metadata that describes data, and for databases of texts, images, or sounds. Cross-modal retrieval implies retrieval across modalities.\nAutomated information retrieval systems are used to reduce what has been called information overload. An IR system is a software system that provides access to books, journals, and other documents, as well as storing and managing those documents. Web search engines are the most visible IR applications.",
+    "source": "Wikipedia contributors — Information retrieval (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387555692",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-bm25",
+    "title": "Okapi BM25",
+    "text": "In information retrieval, Okapi BM25 (BM is an abbreviation of best matching) is a ranking function used by search engines to estimate the relevance of documents to a given search query. It is based on the probabilistic retrieval framework developed in the 1970s and 1980s by Stephen E. Robertson, Karen Spärck Jones, and others.\nThe name of the actual ranking function is BM25. The fuller name, Okapi BM25, includes the name of the first system to use it, which was the Okapi information retrieval system, implemented at London's City University in the 1980s and 1990s. BM25 and its newer variants, e.g. BM25F (a version of BM25 that can take document structure and anchor text into account), represent TF-IDF-like retrieval functions used in document retrieval.",
+    "source": "Wikipedia contributors — Okapi BM25 (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383710681",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-tfidf",
+    "title": "Tf–idf",
+    "text": "In information retrieval, tf–idf (term frequency–inverse document frequency, TF*IDF, TFIDF, TF–IDF, or Tf–idf) is a measure of importance of a word to a document in a collection or corpus, adjusted for the fact that some words appear more frequently in general. Like the bag-of-words model, it models a document as a multiset of words, without word order. It is a refinement over the simple bag-of-words model, by allowing the weight of words to depend on the rest of the corpus.\nIt was often used as a weighting factor in searches of information retrieval, text mining, and user modeling. A survey conducted in 2015 showed that 83% of text-based recommender systems in digital libraries used tf–idf. Variations of the tf–idf weighting scheme were often used by search engines as a central tool in scoring and ranking a document's relevance given a user query.\nOne of the simplest ranking functions is computed by summing the tf–idf for each query term; many more sophisticated ranking functions are variants of this simple model.",
+    "source": "Wikipedia contributors — Tf–idf (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381781093",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-cosine",
+    "title": "Cosine similarity",
+    "text": "In data analysis, cosine similarity is a measure of similarity between two non-zero vectors defined in an inner product space. Cosine similarity is the cosine of the angle between the vectors; that is, it is the dot product of the vectors divided by the product of their lengths. It follows that the cosine similarity does not depend on the magnitudes of the vectors, but only on their angle. The cosine similarity always belongs to the interval [−1,+1]. For example, two proportional vectors have a cosine similarity of +1, two orthogonal vectors have a similarity of 0, and two opposite vectors have a similarity of −1. In some contexts, the component values of the vectors cannot be negative, in which case the cosine similarity is bounded in [0,1].\nFor example, in information retrieval and text mining, each word is assigned a different coordinate and a document is represented by the vector of the numbers of occurrences of each word in the document. Cosine similarity then gives a useful measure of how similar two documents are likely to be, in terms of their subject matter, and independently of the length of the documents.\nThe technique is also used to measure cohesion within clusters in the field of data mining.\nOne advantage of cosine similarity is its low complexity, especially for sparse vectors: only the non-zero coordinates need to be considered.\nOther names for cosine similarity include Orchini similarity and Tucker coefficient of congruence; the Otsuka–Ochiai similarity (see below) is cosine similarity applied to binary data.",
+    "source": "Wikipedia contributors — Cosine similarity (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378075969",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-vector",
+    "title": "Vector space model",
+    "text": "Vector space model (VSM) or term vector model is an algebraic model for representing text documents (or more generally, items) as vectors such that the distance between vectors represents the relevance between the documents. It is used in information filtering, information retrieval, indexing and relevance rankings.  Its first use was in the SMART Information Retrieval System.",
+    "source": "Wikipedia contributors — Vector space model (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381025225",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "index-inverted",
+    "title": "Inverted index",
+    "text": "In information science, an inverted index is a database index storing a mapping from content, such as words or numbers, to its locations in a table, or in a document or a set of documents (named in contrast to a forward index, which maps from documents to content). The purpose of an inverted index is to allow fast full-text searches, at a cost of increased processing when a document is added to the database. The inverted file may be the database file itself, rather than its index. It is the most popular data structure used in document retrieval systems, used on a large scale for example in search engines. Additionally, several significant general-purpose mainframe-based database management systems have used inverted list architectures, including ADABAS, DATACOM/DB, and Model 204.\nThere are two main variants of inverted indexes: A record-level inverted index (or inverted file index or just inverted file) contains a list of references to documents for each word. A word-level inverted index (or full inverted index or inverted list) additionally contains the positions of each word within a document. The latter form offers more functionality (like phrase searches), but needs more processing power and space to be created.",
+    "source": "Wikipedia contributors — Inverted index (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386673722",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "index-token",
+    "title": "Lexical analysis",
+    "text": "Lexical tokenization is conversion of a text into (semantically or syntactically) meaningful lexical tokens belonging to categories defined by a \"lexer\" program. In case of a natural language, those categories include nouns, verbs, adjectives, punctuations etc. In case of a programming language, the categories include identifiers, operators, grouping symbols, data types and language keywords.\nLexical tokenization is related to the type of tokenization used in large language models (LLMs) but with two differences. First, lexical tokenization is usually based on a lexical grammar, whereas LLM tokenizers are usually probability-based. Second, LLM tokenizers perform a second step that converts the tokens into numerical values.",
+    "source": "Wikipedia contributors — Lexical analysis (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380827863",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "index-stem",
+    "title": "Stemming",
+    "text": "In linguistic morphology and information retrieval, stemming is the process of reducing inflected (or sometimes derived) words to their word stem, base or root form—generally a written word form. The stem need not be identical to the morphological root of the word; it is usually sufficient that related words map to the same stem, even if this stem is not in itself a valid root. Algorithms for stemming have been studied in computer science since the 1960s. Many search engines treat words with the same stem as synonyms as a kind of query expansion, a process called conflation.\nA computer program or subroutine that stems word may be called a stemming program, stemming algorithm, or stemmer.",
+    "source": "Wikipedia contributors — Stemming (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390055509",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "index-stop",
+    "title": "Stop word",
+    "text": "Stop words, also spelled stopwords, are the words in a stop list (or stoplist or negative dictionary) which are filtered out (\"stopped\") before or after processing of natural language data (i.e. text) because they are deemed to have little semantic value or are otherwise insignificant for the task at hand. There is no single universal list of stop words used by all natural language processing (NLP) tools, nor any agreed upon rules for identifying stop words, and indeed not all tools even use such a list. Therefore, any group of words can be chosen as the stop words for a given purpose. The \"general trend in [information retrieval] systems over time has been from standard use of quite large stop lists (200–300 terms) to very small stop lists (7–12 terms) to no stop list whatsoever\".",
+    "source": "Wikipedia contributors — Stop word (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387183267",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-expansion",
+    "title": "Query expansion",
+    "text": "Query expansion (QE) is the process of reformulating a given query to improve retrieval performance in information retrieval operations, particularly in the context of query understanding.\nIn the context of search engines, query expansion involves evaluating a user's input (what words were typed into the search query area, and sometimes other types of data) and expanding the search query to match additional documents.  Query expansion involves techniques such as:\n\nFinding synonyms of words, and searching for the synonyms as well\nFinding semantically related words (e.g. antonyms, meronyms, hyponyms, hypernyms)\nFinding all the various morphological forms of words by stemming each word in the search query\nFixing spelling errors and automatically searching for the corrected form or suggesting it in the results\nRe-weighting the terms in the original query\nQuery expansion is a methodology studied in the field of computer science, particularly within the realm of natural language processing and information retrieval.",
+    "source": "Wikipedia contributors — Query expansion (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388557203",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ir-feedback",
+    "title": "Relevance feedback",
+    "text": "Relevance feedback is a feature of some information retrieval and recommender systems.  The idea behind relevance feedback is to take the results that are initially returned from a given query, to gather user feedback, and to use information about whether or not those results are relevant to perform a new query.  We can usefully distinguish between three types of feedback: explicit feedback, implicit feedback, and blind or \"pseudo\" feedback.",
+    "source": "Wikipedia contributors — Relevance feedback (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373488309",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "eval-precision",
+    "title": "Precision and recall",
+    "text": "In classification, precision and recall are performance metrics that apply to data retrieved from a collection, corpus or sample space.\nPrecision (also called positive predictive value) is the fraction of relevant instances among the retrieved instances. Written as a formula:\nPrecision=Relevant retrieved instancesAll 𝐫𝐞𝐭𝐫𝐢𝐞𝐯𝐞𝐝 instances\nRecall (also known as sensitivity) is the fraction of relevant instances that were retrieved. Written as a formula:\nRecall=Relevant retrieved instancesAll 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭 instances\nBoth precision and recall are therefore based on relevance. \nConsider a computer program for recognizing dogs (the relevant element) in a digital photograph. Upon processing a picture which contains ten cats and twelve dogs, the program identifies eight dogs. Of the eight elements identified as dogs, only five actually are dogs (true positives), while the other three are cats (false positives). Seven dogs were missed (false negatives), and seven cats were correctly excluded (true negatives). The program's precision is then 5/8 (true positives / selected elements) while its recall is 5/12 (true positives / relevant elements).\nAdopting a hypothesis-testing approach, where in this case, the null hypothesis is that a given item is irrelevant (not a dog), absence of type I and type II errors (perfect specificity and sensitivity) corresponds respectively to perfect precision (no false positives) and perfect recall (no false negatives).  \nMore generally, recall is simply the complement of the type II error rate (i.e., one minus the type II error rate). Precision is related to the type I error rate, but in a slightly more complicated way, as it also depends upon the prior distribution of seeing a relevant vs. an irrelevant item.\nThe above cat and dog example contained 8 − 5 = 3 type I errors (false positives) out of 10 total cats (true negatives), for a type I error rate of 3/10, and 12 − 5 = 7 type II errors (false negatives), for a type II error rate of 7/12.  Precision can be seen as a measure of quality, and recall as a measure of quantity. \nHigher precision means that an algorithm returns more relevant results than irrelevant ones, and high recall means that an algorithm returns most of the relevant results (whether or not irrelevant ones are also returned).",
+    "source": "Wikipedia contributors — Precision and recall (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388539455",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "eval-ndcg",
+    "title": "Discounted cumulative gain",
+    "text": "Discounted cumulative gain (DCG) is a measure of ranking quality in information retrieval. It is normalized so that it is comparable across queries, giving Normalized DCG (nDCG or NDCG). (N)DCG is used to measure effectiveness of search engine algorithms, recommender systems and related applications. Using a graded relevance scale of documents in a search-engine result set, DCG sums the usefulness, or gain, of the results discounted by their position in the result list. NDCG is DCG normalized by the maximum possible DCG of the result set when ranked from highest to lowest gain, thus adjusting for the different numbers of relevant results for different queries.",
+    "source": "Wikipedia contributors — Discounted cumulative gain (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383184584",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "web-pagerank",
+    "title": "PageRank",
+    "text": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder Larry Page. PageRank is a way of measuring the importance of website pages. According to Google: PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important the website is. The underlying assumption is that more important websites are likely to receive more links from other websites. Currently, PageRank is not the only algorithm used by Google to order search results, but it is the first algorithm that was used by the company, and it is the best known. As of September 24, 2019, all patents associated with PageRank have expired.",
+    "source": "Wikipedia contributors — PageRank (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390038514",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "lm-query",
+    "title": "Query likelihood model",
+    "text": "The query likelihood model is a language model used in information retrieval. A language model is constructed for each document in the collection. It is then possible to rank each document by the probability of specific documents given a query. This is interpreted as being the likelihood of a document being relevant given a query.",
+    "source": "Wikipedia contributors — Query likelihood model (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1315595789",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "lm-smoothing",
+    "title": "Additive smoothing",
+    "text": "In statistics, additive smoothing, also called Laplace smoothing or Lidstone smoothing, is a technique used to smooth count data, eliminating issues caused by certain values having 0 occurrences. Given a set of observation counts 𝐱=⟨x1,x2,…,xd⟩ from a d-dimensional multinomial distribution with N trials, a \"smoothed\" version of the counts gives the estimator\n\nθ̂i=xi+αN+αd(i=1,…,d),\nwhere the smoothed count x̂i=Nθ̂i, and the \"pseudocount\" α > 0 is a smoothing parameter, with α = 0 corresponding to no smoothing (this parameter is explained in § Pseudocount below). Additive smoothing is a type of shrinkage estimator, as the resulting estimate will be between the empirical probability (relative frequency) xi/N and the uniform probability 1/d. Common choices for α are 0 (no smoothing), +1⁄2 (the Jeffreys prior), or 1 (Laplace's rule of succession), but the parameter may also be set empirically based on the observed data.\nFrom a Bayesian point of view, this corresponds to the expected value of the posterior distribution, using a symmetric Dirichlet distribution with parameter α as a prior distribution. In the special case where the number of categories is 2, this is equivalent to using a beta distribution as the conjugate prior for the parameters of the binomial distribution.",
+    "source": "Wikipedia contributors — Additive smoothing (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372547969",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "text-classify",
+    "title": "Naive Bayes classifier",
+    "text": "In statistics, naive (sometimes simple or idiot's) Bayes classifiers are a family of \"probabilistic classifiers\" which assume that the features are conditionally independent, given the target class. In other words, a naive Bayes model assumes the information about the class provided by each variable is unrelated to the information from the others, with no information shared between the predictors. The highly unrealistic nature of this assumption, called the naive independence assumption, is what gives the classifier its name. These classifiers are some of the simplest Bayesian network models.\nNaive Bayes classifiers generally perform worse than more advanced models like logistic regressions, especially at quantifying uncertainty (with naive Bayes models often producing wildly overconfident probabilities). However, they are highly scalable, requiring only one parameter for each feature or predictor in a learning problem. Maximum-likelihood training can be done by evaluating a closed-form expression (simply by counting observations in each group), rather than the expensive iterative approximation algorithms required by most other models.\nDespite the use of Bayes' theorem in the classifier's decision rule, naive Bayes is not (necessarily) a Bayesian method, and naive Bayes models can be fit to data using either Bayesian or frequentist methods.",
+    "source": "Wikipedia contributors — Naive Bayes classifier (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390244712",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "text-cluster",
+    "title": "K-means clustering",
+    "text": "k-means clustering is a method of vector quantization, originally from signal processing, that aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean (cluster centers or cluster centroid). This results in a partitioning of the data space into Voronoi cells. k-means clustering minimizes within-cluster variances (squared Euclidean distances), but not regular Euclidean distances, which would be the more difficult Weber problem: the mean optimizes squared errors, whereas only the geometric median minimizes Euclidean distances. For instance, better Euclidean solutions can be found using k-medians and k-medoids.\nThe problem is computationally difficult (NP-hard); however, efficient heuristic algorithms converge quickly to a local optimum. These are usually similar to the expectation–maximization algorithm for mixtures of Gaussian distributions via an iterative refinement approach employed by both k-means and Gaussian mixture modeling. They both use cluster centers to model the data; however, k-means clustering tends to find clusters of comparable spatial extent, while the Gaussian mixture model allows clusters to have different shapes.\nThe unsupervised k-means algorithm has a loose relationship to the k-nearest neighbor classifier, a popular supervised machine learning technique for classification that is often confused with k-means due to the name. Applying the 1-nearest neighbor classifier to the cluster centers obtained by k-means classifies new data into the existing clusters. This is known as nearest centroid classifier or Rocchio algorithm.",
+    "source": "Wikipedia contributors — K-means clustering (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389946174",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "rec-content",
+    "title": "Recommender system",
+    "text": "A recommender system, also called a recommendation engine or content discovery platform is a type of information filtering system that aims to suggest items most relevant for some input or to a particular user.  In the context of social media, search engines, and other online services, a recommender system for a given service might sometimes informally but erroneously be referred to as the service's \"algorithm\".  The use of recommender systems is pervasive, with commonly recognised examples including the generation of playlists for video and music streaming services, product recommendations for e-commerce platforms, and topics and individual items posted on social media platforms and the open web.  Online services employ machine learning or specialized deep learning recommendation models (DLRMs) that analyze user behavior and preferences to generate personalized content feeds for millions of users at any moment.  The value of these systems becomes particularly evident in scenarios where users must select from a large number of options, such as products, media, or content.  Suggestions are typically designed to shorten or work as a substitute for decision-making processes, including the selection of a product, musical selection, or online news source to read.",
+    "source": "Wikipedia contributors — Recommender system (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389263785",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "rec-collab",
+    "title": "Collaborative filtering",
+    "text": "Collaborative filtering (CF) is, besides content-based filtering, one of two major techniques used by recommender systems. Collaborative filtering has two senses, a narrow one and a more general one.\nIn the newer, narrower sense, collaborative filtering is a method of making automatic predictions (filtering) about a user's interests by utilizing preferences or taste information collected from many users (collaborating). This approach assumes that if persons A and B share similar opinions on one issue, they are more likely to agree on other issues compared to a random pairing of A with another person. For instance, a collaborative filtering system for television programming could predict which shows a user might enjoy based on a limited list of the user's tastes (likes or dislikes). These predictions are specific to the user, but use information gleaned from many users. This differs from the simpler approach of giving an average (non-specific) score for each item of interest, for example based on its number of votes.\nIn the more general sense, collaborative filtering is the process of filtering information or patterns using techniques involving collaboration among multiple agents, viewpoints, data sources, etc. Applications of collaborative filtering typically involve very large data sets. Collaborative filtering methods have been applied to many kinds of data including: sensing and monitoring data, such as in mineral exploration, environmental sensing over large areas or multiple sensors; financial data, such as financial service institutions that integrate many financial sources; and user data from electronic commerce and web applications.\nThis article focuses on collaborative filtering for user data, but some of the methods also apply to other major applications.",
+    "source": "Wikipedia contributors — Collaborative filtering (CC BY-SA 4.0)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389253245",
+    "license": "CC BY-SA 4.0"
+  }
+]
