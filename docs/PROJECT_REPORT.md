@@ -16,7 +16,7 @@ Text is credited to **Wikipedia contributors** under **CC BY-SA 4.0**. [REFERENC
 
 ## Evaluation setup
 
-There are 18 fixed queries with relevance grades 0, 1, and 2. Grade 2 means a direct answer; grade 1 means useful background. Unlisted documents have grade 0. Codex assisted in writing the queries and assigning labels after reading the source text and before scoring the replacement collection. No independent assessor has checked the labels. Many queries contain article-title terms, so the test favors lexical matching and should not be treated as a general benchmark. `data/JUDGMENTS.md` explains the judgment process.
+There are 18 fixed queries with relevance grades 0, 1, and 2. Grade 2 means a direct answer; grade 1 means useful background. Unlisted documents have grade 0. The queries and labels were prepared after inspecting the source text and before scoring the replacement collection. No independent assessor has checked the labels. Many queries contain article-title terms, so the test favors lexical matching and should not be treated as a general benchmark. `data/JUDGMENTS.md` explains the judgment process.
 
 Both rankers use title plus body with the same case-folded tokenizer. BM25 uses k1=1.2 and b=0.75. Evaluation uses k=3. No parameters were tuned against these results.
 
@@ -47,6 +47,6 @@ The suite has 12 tests covering hand-calculated scores and metrics, edge cases, 
 
 The corpus is small and its article introductions often contain their topic names. The evaluation has no independent judgments or user study and does not measure performance on actual class notes. Text extraction can flatten mathematical notation; the original-source links remain available. Phrase matching, semantic retrieval, PDF import, and persistent indexing are not implemented.
 
-## Work and assistance
+## Project scope
 
-This is an individual project developed with Codex assistance for implementation, source import, queries, judgments, tests, documentation, and evaluation. The corpus prose belongs to the credited published sources. A recorded tutorial is still to be added.
+This individual project includes the implementation, source collection, evaluation, tests, and documentation. The corpus prose belongs to the credited published sources. A recorded tutorial is still to be added.

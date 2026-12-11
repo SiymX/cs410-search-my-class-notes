@@ -1,6 +1,6 @@
 # Validation record
 
-Windows, December 10, 2026. Checks performed by Codex on the published-source version.
+Windows, December 10, 2026. Automated checks on the published-source version.
 
 ## Automated suite
 

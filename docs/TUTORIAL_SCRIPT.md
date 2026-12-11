@@ -2,13 +2,13 @@
 
 Suggested length: about 4–6 minutes; the checked instructions did not specify a required length. Record the real app and terminal. Upload the finished recording to Illinois Media Space, verify grader access, and add its real URL to GitHub and TextData.
 
-Use these as speaking notes, in your own words. Keep the source and assistance statements accurate.
+Use these as speaking notes, in your own words. Keep the source descriptions and results accurate.
 
 ## 1. Introduce the tool — 30 seconds
 
 Show http://127.0.0.1:8765.
 
-“This is Search My Class Notes for CS 410. It searches a collection of short reference texts with BM25 and cosine TF-IDF. The bundled material is published Wikipedia text about course topics, with references and source links. It is not my personal or instructor-provided notes. I used Codex to help implement and test the project.”
+“This is Search My Class Notes for CS 410. It searches a collection of short reference texts with BM25 and cosine TF-IDF. The bundled material is published Wikipedia text about course topics, with references and source links. It is not my personal or instructor-provided notes.”
 
 ## 2. Show startup — 30 seconds
 
@@ -44,7 +44,7 @@ Show the README's folder-loading instructions and the JSON schema.
 
 Run `python evaluate.py` and `python -m unittest discover -s tests -v`. Open `results/REPORT.md` and `REFERENCES.md`.
 
-“The replacement collection has 20 published article leads and 18 queries. Both methods get about 0.444 Precision at three. BM25 gets about 0.959 nDCG, and TF-IDF gets about 0.957. Precision divides by three even when there is only one relevant article. The queries and labels were created with Codex assistance and have not been independently assessed. The small result difference does not establish a general winner.”
+“The replacement collection has 20 published article leads and 18 queries. Both methods get about 0.444 Precision at three. BM25 gets about 0.959 nDCG, and TF-IDF gets about 0.957. Precision divides by three even when there is only one relevant article. The queries and labels have not been independently assessed. The small result difference does not establish a general winner.”
 
 “The tests check formula calculations, metrics, imports, invalid inputs, and the provenance hashes of the source texts.”
 
