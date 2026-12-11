@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Search My Class Notes</title><link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script></head>
+<body><main>
+<header><div class="brand">SMCN <span>/ CS 410</span></div><div class="local">● Runs locally</div></header>
+<section class="intro"><p class="eyebrow">FIND THE SECTION YOU REMEMBER</p><h1>Your notes.<br>A better way back.</h1><p class="subtitle">Search lecture sections and compare two ways of ranking the same notes.</p></section>
+<form id="search-form"><label for="query">What are you looking for?</label><div class="search-row"><input id="query" name="q" placeholder="Try PageRank link importance" maxlength="500" autocomplete="off" required><button type="submit">Search notes <span aria-hidden="true">↗</span></button></div><div class="options"><label for="k">Results per method</label><select id="k"><option>3</option><option selected>5</option><option>10</option></select><span id="stats">Loading collection…</span></div></form>
+<div class="examples"><span>Try a query</span><button type="button" data-query="PageRank link importance">PageRank link importance</button><button type="button" data-query="query document vectors">query document vectors</button><button type="button" data-query="Laplace smoothing zero counts">Laplace smoothing zero counts</button></div>
+<p id="status" role="status" aria-live="polite">Enter a query to compare BM25 and TF-IDF.</p>
+<div class="columns"><section aria-labelledby="bm25-heading"><div class="column-title"><h2 id="bm25-heading">BM25</h2><span>Primary ranker</span></div><p class="method-note">Balances term matches, repetition, and section length.</p><div id="bm25"></div></section><section aria-labelledby="tfidf-heading"><div class="column-title"><h2 id="tfidf-heading">TF-IDF</h2><span>Cosine baseline</span></div><p class="method-note">Compares weighted query and section vectors.</p><div id="tfidf"></div></section></div>
+<footer><p id="collection-note">Loading collection information…</p><p><a href="/references" target="_blank" rel="noopener">Bundled corpus references & attribution ↗</a> · Text: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Wikipedia contributors. Plain-text formatting; no generated replacement prose.</p><p>Exact lexical matching · Unicode tokenization · Search works offline · Scores have different scales across methods.</p></footer>
+</main></body></html>
