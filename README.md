@@ -6,7 +6,7 @@ CS 410 final project · Khandakar Sayeem (`ksayeem2`) · Individual project
 
 ## Tutorial video
 
-[Watch the project walkthrough](https://www.youtube.com/watch?v=vR_AzgNmZPg).
+[Watch on Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_t1drb9q9) · [YouTube copy](https://www.youtube.com/watch?v=vR_AzgNmZPg).
 
 ## Run it
 
