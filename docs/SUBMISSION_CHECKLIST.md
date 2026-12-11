@@ -15,7 +15,7 @@ Deadline shown by Coursera when checked: December 11, 2026, 12:59 AM EST (just a
 
 - [ ] Student review of the implementation, results, and course AI-use policy. Assistance is disclosed in the README and report.
 - [ ] Verify instructor approval for an individual project. The course overview says teams of one or two require approval; no approval is asserted here.
-- [ ] Publish the project to a **public GitHub repository**. Check the README renders and the source is accessible without signing in.
+- [x] Published to **https://github.com/SiymX/cs410-search-my-class-notes**. README checked; anonymous download verified all 24 files, all 12 tests, and reproducible evaluation results.
 - [ ] Record the actual software-usage tutorial. A script is not a recording.
 - [ ] Upload the tutorial to **Illinois Media Space** and verify access for graders.
 - [ ] Add the real presentation link to the repository README.
@@ -35,7 +35,7 @@ Paste only after replacing the bracketed fields with actual public links and che
 >
 > Codex assisted with the implementation, evaluation queries and relevance labels, tests, documentation, and evaluation. The source prose was fetched from the credited articles rather than generated. The 18-query results and limitations are in the repository report.
 >
-> Code and documentation: [REAL GITHUB REPOSITORY URL]
+> Code and documentation: https://github.com/SiymX/cs410-search-my-class-notes
 >
 > Software tutorial: [REAL ILLINOIS MEDIA SPACE URL]
 >
